@@ -1,0 +1,13 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+node_modules/
+dist/
+storage/uploads/*
+storage/vector_db/*
+!storage/uploads/.gitkeep
+!storage/vector_db/.gitkeep
+backend/app/ml/artifacts/*
+!backend/app/ml/artifacts/.gitkeep
+reports/*.html

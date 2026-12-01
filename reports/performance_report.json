@@ -1,0 +1,7 @@
+{
+  "status": "not_run",
+  "reason": "No load-test execution was performed during the local verification run.",
+  "requested_user_levels": [10, 50, 100],
+  "measured_metrics": null,
+  "note": "No performance numbers are claimed. Run Locust after installing requirements and starting the application; see locustfile.py and README.md."
+}

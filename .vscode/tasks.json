@@ -1,0 +1,23 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Run DocuMind backend",
+			"type": "shell",
+			"command": "cd backend && PYTHONPATH=. ../.venv/bin/python -m uvicorn app.main:app --host 127.0.0.1 --port 8000",
+			"isBackground": true,
+			"runOptions": {
+				"runOn": "folderOpen"
+			}
+		},
+		{
+			"label": "Run DocuMind UI",
+			"type": "shell",
+			"command": "cd frontend && npm run dev -- --host 127.0.0.1",
+			"isBackground": true,
+			"runOptions": {
+				"runOn": "folderOpen"
+			}
+		}
+	]
+}
