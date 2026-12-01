@@ -66,3 +66,4 @@ Use this persistent local account:
 The account is stored in `backend/documind_dev.db` and will remain available when the server is restarted.
 
 Press `Control-C` in both terminals to stop the application.
+# Documind-Ai
